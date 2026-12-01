@@ -1,4 +1,4 @@
-let api = `https://v6.exchangerate-api.com/v6/258fcdd3329e15a4ec2e069b/latest/USD`;
+let api = `https://v6.exchangerate-api.com/v6/YOUR_API_KEY/latest/USD`;
 const fromDropDown = document.getElementById("from-currency-select");
 const toDropDown = document.getElementById("to-currency-select");
 
